@@ -1,0 +1,12 @@
+#Features available before the day you want to predict
+# TR_rolling_mean_7
+# TR_rolling_median_7
+# TR_rolling_std_7
+# TR_historical_zscore_30d
+# TR_growth_rate_1d_pct
+# TR_growth_rate_7d_pct 
+# TR_growth_from_month_start_pct
+
+#Features calculated using the current day’s transaction count
+# Weekend_flag
+# Day_of_week
